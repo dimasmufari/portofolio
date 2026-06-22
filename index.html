@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio | Dimas Muhamad Fathu Rizkillah</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#0f172a;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.3);
+}
+
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.nav-links a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:120px 20px 50px;
+}
+
+.hero img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #38bdf8;
+    box-shadow:0 0 25px rgba(56,189,248,.5);
+}
+
+.hero h1{
+    margin-top:20px;
+    font-size:3.5rem;
+    color:#38bdf8;
+}
+
+.hero p{
+    margin-top:10px;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    opacity:.9;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.title h2{
+    color:#38bdf8;
+    font-size:2rem;
+}
+
+.about,
+.education,
+.contact{
+    background:#1e293b;
+    padding:30px;
+    border-radius:15px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.skill-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+}
+
+.skill-card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.skill-card ul{
+    list-style:none;
+}
+
+.skill-card li{
+    margin-bottom:10px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:#1e293b;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+}
+
+.project-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:20px;
+}
+
+.project-content h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.project-content p{
+    color:#cbd5e1;
+    line-height:1.6;
+}
+
+.education{
+    text-align:center;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+    color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+.nav-links{
+    display:none;
+}
+
+.hero h1{
+    font-size:2rem;
+}
+
+.hero img{
+    width:180px;
+    height:180px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="nav-container">
+<div class="logo">Portfolio</div>
+
+<div class="nav-links">
+<a href="#about">Tentang</a>
+<a href="#skills">Keahlian</a>
+<a href="#projects">Proyek</a>
+<a href="#education">Pendidikan</a>
+<a href="#contact">Kontak</a>
+</div>
+
+</div>
+</nav>
+
+<section class="hero">
+
+<div>
+
+<img src="profile.jpg" alt="Foto Profil">
+
+<h1>Dimas Muhamad Fathu Rizkillah</h1>
+
+<p>
+Mahasiswa Teknik Komputer | IoT Enthusiast | Machine Learning | Web Developer
+</p>
+
+<a href="cv.pdf" download class="btn">
+Download CV
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="title">
+<h2>Tentang Saya</h2>
+</div>
+
+<div class="about">
+Saya adalah mahasiswa Teknik Komputer Universitas Wiralodra angkatan 2023 yang memiliki minat pada bidang Internet of Things (IoT), Machine Learning, dan Web Development. Saya aktif mengembangkan berbagai proyek teknologi yang menggabungkan perangkat keras dan perangkat lunak untuk menghasilkan solusi yang inovatif dan bermanfaat.
+</div>
+
+</section>
+
+<section id="skills">
+
+<div class="title">
+<h2>Keahlian</h2>
+</div>
+
+<div class="skills">
+
+<div class="skill-card">
+<h3>Programming</h3>
+<ul>
+<li>Python</li>
+<li>C/C++</li>
+<li>PHP</li>
+<li>JavaScript</li>
+<li>HTML & CSS</li>
+</ul>
+</div>
+
+<div class="skill-card">
+<h3>Database</h3>
+<ul>
+<li>MySQL</li>
+<li>Firebase</li>
+</ul>
+</div>
+
+<div class="skill-card">
+<h3>IoT</h3>
+<ul>
+<li>ESP32</li>
+<li>Arduino</li>
+<li>MQTT</li>
+<li>Node-RED</li>
+</ul>
+</div>
+
+<div class="skill-card">
+<h3>Machine Learning</h3>
+<ul>
+<li>TensorFlow</li>
+<li>OpenCV</li>
+<li>Keras</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<div class="title">
+<h2>Proyek Saya</h2>
+</div>
+
+<div class="projects">
+
+<div class="project-card">
+<img src="images/meteran.jpg" alt="Meteran Digital">
+<div class="project-content">
+<h3>Meteran Digital Otomatis</h3>
+<p>ESP32, Rotary Encoder, LCD I2C dan DFPlayer Mini.</p>
+</div>
+</div>
+
+<div class="project-card">
+<img src="images/iot.jpg" alt="IoT">
+<div class="project-content">
+<h3>Sistem Monitoring Perairan IoT</h3>
+<p>Monitoring kondisi perairan secara real-time menggunakan sensor dan smartphone.</p>
+</div>
+</div>
+
+<div class="project-card">
+<img src="images/cnn.jpg" alt="CNN">
+<div class="project-content">
+<h3>Klasifikasi Sampah Menggunakan CNN</h3>
+<p>Implementasi CNN untuk mendeteksi jenis sampah organik dan anorganik.</p>
+</div>
+</div>
+
+<div class="project-card">
+<img src="images/desa.jpg" alt="Website Desa">
+<div class="project-content">
+<h3>Website Profil Desa Karanganyar</h3>
+<p>Website informasi dan publikasi profil desa.</p>
+</div>
+</div>
+
+<div class="project-card">
+<img src="images/nextgen.jpg" alt="NEXTGEN">
+<div class="project-content">
+<h3>NEXTGEN Digital Store</h3>
+<p>Website top up digital berbasis PHP, MySQL dan Tailwind CSS.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<div class="title">
+<h2>Pendidikan</h2>
+</div>
+
+<div class="education">
+<h3>Universitas Wiralodra</h3>
+<p>Teknik Komputer</p>
+<p>Angkatan 2023 - Sekarang</p>
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="title">
+<h2>Kontak</h2>
+</div>
+
+<div class="contact">
+<p>Email:</p>
+<p>
+<a href="mailto:dimasmufari29@gmail.com">
+dimasmufari29@gmail.com
+</a>
+</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 Dimas Muhamad Fathu Rizkillah
+</footer>
+
+</body>
+</html>
